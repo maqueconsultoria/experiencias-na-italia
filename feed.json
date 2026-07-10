@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Experiências na Itália",
+    "description": "",
+    "home_page_url": "https://maqueconsultoria.github.io/experiencias-na-italia",
+    "feed_url": "https://maqueconsultoria.github.io/experiencias-na-italia/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Xys"
+    },
+    "items": [
+        {
+            "id": "https://maqueconsultoria.github.io/experiencias-na-italia/12-04-2026-saindo-do-brasil.html",
+            "url": "https://maqueconsultoria.github.io/experiencias-na-italia/12-04-2026-saindo-do-brasil.html",
+            "title": "12-04-2026 Saindo do Brasil",
+            "summary": "Saí do Brasil no dia 12/04/2026. sfdsfsd",
+            "content_html": "<p>Saí do Brasil no dia 12/04/2026.</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/20260429_085204.jpg\" alt=\"\" width=\"487\" height=\"649\" sizes=\"(max-width: 1920px) 100vw, 1920px\" srcset=\"https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-xs.jpg 640w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-sm.jpg 768w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-md.jpg 1024w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-lg.jpg 1366w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-xl.jpg 1600w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-2xl.jpg 1920w\"></figure>\n<p> </p>\n<p>sfdsfsd</p>",
+            "author": {
+                "name": "Xys"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-07-10T21:38:53+02:00",
+            "date_modified": "2026-07-10T21:38:53+02:00"
+        }
+    ]
+}

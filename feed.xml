@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Experiências na Itália</title>
+    <link href="https://maqueconsultoria.github.io/experiencias-na-italia/feed.xml" rel="self" />
+    <link href="https://maqueconsultoria.github.io/experiencias-na-italia" />
+    <updated>2026-07-10T21:38:53+02:00</updated>
+    <author>
+        <name>Xys</name>
+    </author>
+    <id>https://maqueconsultoria.github.io/experiencias-na-italia</id>
+
+    <entry>
+        <title>12-04-2026 Saindo do Brasil</title>
+        <author>
+            <name>Xys</name>
+        </author>
+        <link href="https://maqueconsultoria.github.io/experiencias-na-italia/12-04-2026-saindo-do-brasil.html"/>
+        <id>https://maqueconsultoria.github.io/experiencias-na-italia/12-04-2026-saindo-do-brasil.html</id>
+
+        <updated>2026-07-10T21:38:53+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Saí do Brasil no dia 12/04/2026. sfdsfsd
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Saí do Brasil no dia 12/04/2026.</p>
+<figure class="post__image"><img loading="lazy"  src="https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/20260429_085204.jpg" alt="" width="487" height="649" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-xs.jpg 640w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-sm.jpg 768w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-md.jpg 1024w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-lg.jpg 1366w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-xl.jpg 1600w ,https://maqueconsultoria.github.io/experiencias-na-italia/media/posts/1/responsive/20260429_085204-2xl.jpg 1920w"></figure>
+<p> </p>
+<p>sfdsfsd</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
